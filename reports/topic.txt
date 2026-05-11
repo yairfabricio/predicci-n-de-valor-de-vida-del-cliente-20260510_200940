@@ -1,0 +1,1 @@
+Predicción de Valor de Vida del Cliente (LTV) y Optimización de Ofertas: Modelo para segmentar clientes por su valor y riesgo de fuga, asignando de forma automática la próxima mejor oferta para maximizar retención e ingresos.
